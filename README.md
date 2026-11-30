@@ -68,7 +68,7 @@ All commands are for Command Prompt (cmd).
 **3.1 Get the code**
 
 ```
-git clone https://github.com/YOUR-USERNAME/helmet-detection-yolo11.git
+git clone https://github.com/Sania6699/helmet-detection-yolo11.git
 cd helmet-detection-yolo11
 ```
 
