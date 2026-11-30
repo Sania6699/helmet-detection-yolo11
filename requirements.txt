@@ -1,0 +1,4 @@
+ultralytics==8.4.220
+streamlit
+pillow
+pandas

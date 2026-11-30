@@ -1,0 +1,22 @@
+# virtual environment
+venv/
+.venv/
+
+# dataset and training output (download the dataset separately)
+helmet_data/
+runs/
+*.zip
+
+# pretrained weights that Ultralytics downloads automatically
+yolo11n.pt
+
+# personal test photo and one-off check scripts
+yourimage.jpg
+leak_check.py
+leak_check2.py
+
+# python
+__pycache__/
+*.pyc
+
+# best.pt is NOT ignored: it is the trained model
